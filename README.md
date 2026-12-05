@@ -1,6 +1,8 @@
 # Genesis-Parent-Portal-Conference-Detector
 A lightweight browser userscript that automatically monitors the **Genesis Parent Portal** (`parents.edison.k12.nj.us`) for open parent-teacher conference time slots and alerts you the moment a spot becomes available.
 
+<img width="2816" height="1516" alt="Screenshot 2026-12-04 at 6 42 58 PM-redacted (1)" src="https://github.com/user-attachments/assets/33c8cfdb-4386-4d09-bcec-616cc3f7b813" />
+
 ## How It Works
 Instead of repeatedly refreshing a static page, this bot simulates normal navigation so session states stay fresh:
 1. Opens your **Conferences** list page.
@@ -30,6 +32,8 @@ Instead of repeatedly refreshing a static page, this bot simulates normal naviga
 - **Test Sound:** Preview the alert chime and unlock browser audio permissions.
 - **Go to List:** Jump directly back to the main Conferences overview page.
 - **Hide:** Stop the bot and dismiss the floating UI widget.
+
+<img width="895" height="530" alt="Screenshot 2026-12-04 at 7 03 31 PM" src="https://github.com/user-attachments/assets/7c103060-e03d-4ba0-848a-20eb37430830" />
 
 ## Disclaimer
 This tool is intended for personal convenience to assist parents in booking school conference slots. Keep polling intervals reasonable (30s+ recommended) to avoid rate-limiting or session timeouts.
